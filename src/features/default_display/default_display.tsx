@@ -1,8 +1,8 @@
 import EducationSection from '../education/education_section'
 import InternshipSection from '../internships/internship_section'
-import './homepage.css'
+import './default_display.css'
 
-function Homepage() {
+function DefaultDisplay() {
   return (
     <section id="center">
       <EducationSection></EducationSection>
@@ -11,4 +11,4 @@ function Homepage() {
   )
 }
 
-export default Homepage
+export default DefaultDisplay
