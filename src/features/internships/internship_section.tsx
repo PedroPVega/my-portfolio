@@ -12,7 +12,7 @@ function InternshipSection() {
     <div>
       <h2>Work Experiences</h2>
       {internship_list.map((internship) => (
-        <li key={internship.company}>
+        <div key={internship.company}>
           <ClickableCard onSelect={handleSelectInternship}>
             <InternshipCard
               title={internship.company}
@@ -20,7 +20,7 @@ function InternshipSection() {
               dates={internship.dates}
             ></InternshipCard>
           </ClickableCard>
-        </li>
+        </div>
       ))}
     </div>
   )

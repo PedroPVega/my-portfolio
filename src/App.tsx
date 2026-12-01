@@ -1,17 +1,15 @@
 import Hero from './features/hero/hero'
-import EducationSection from './features/education/education_section'
-import InternshipSection from './features/internships/internship_section'
+import Homepage from './features/homepage/homepage'
 import CompetenciesColumn from './features/competencies/competencies'
 
 function App() {
   return (
     <>
       <Hero></Hero>
-      <CompetenciesColumn></CompetenciesColumn>
-      <section id="center">
-        <EducationSection></EducationSection>
-        <InternshipSection></InternshipSection>
-      </section>
+      <div id="content">
+        <CompetenciesColumn></CompetenciesColumn>
+        <Homepage />
+      </div>
     </>
   )
 }

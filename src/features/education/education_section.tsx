@@ -7,7 +7,7 @@ function EducationSection() {
     <div>
       <h2>Studies (Masters degree):</h2>
       {education.map((syllabus) => (
-        <li key={syllabus.name}>
+        <div key={syllabus.name}>
           <EducationCard
             name={syllabus.name}
             faculty={syllabus.faculty}
@@ -15,7 +15,7 @@ function EducationSection() {
             dates={syllabus.dates}
             city={syllabus.city}
           ></EducationCard>
-        </li>
+        </div>
       ))}
     </div>
   )
