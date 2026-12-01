@@ -1,18 +1,26 @@
 // src/features/hero/hero.tsx
 import { hero } from '../../data/hero'
 import portrait from '../../assets/Image.jpeg'
+import './hero.css'
 
 function Hero() {
   return (
-    <div>
-      <section>
-        <div>
-          <h1>{hero.name}</h1>
-          <h2>{hero.role}</h2>
+    <div id="hero">
+      <section id="hero-title">
+        <div id="title-text">
+          <h1 id="hero-pseudo">{hero.name}</h1>
+          <h2 id="hero-role">{hero.role}</h2>
         </div>
-        <img src={portrait} alt="personal picture"></img>
+        <div id="img-container">
+          <img id="personal-picture" src={portrait} alt="personal picture"></img>
+        </div>
       </section>
-      <p>{hero.description}</p>
+      <section id="hero-description">
+        <div id="hero-line-container">
+          <hr id="hero-line"></hr>
+        </div>
+        <p>{hero.description}</p>
+      </section>
     </div>
   )
 }

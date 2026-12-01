@@ -1,0 +1,57 @@
+#hero {
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+#hero-title {
+  background-color: #f4f4f4;
+  display: flex;
+  justify-content: justify;
+  max-height: 15%;
+  min-width: 0;
+  position: relative;
+  padding-left: 3%;
+}
+
+#hero-description {
+  background-color: #f4f4f4;
+  padding-bottom: 1%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 1%;
+  text-align: justify;
+}
+
+#img-container {
+  position: absolute;
+  right: 3%;
+  flex: 1;
+  width: 30%;
+  height: 30%;
+  max-width: 128px;
+  max-height: 128px;
+}
+
+#personal-picture {
+  position: absolute;
+  object-fit: scale-down;
+  width: min-content;
+  inset: 0;
+  max-height: 128px;
+  max-width: 128px;
+}
+
+#hero-pseudo {
+  color: #540505;
+}
+
+#hero-role {
+  color: #545454;
+}
+
+#hero-line {
+  background-color: #545454;
+  height: 1px;
+  width: 94%;
+  border: none;
+}
