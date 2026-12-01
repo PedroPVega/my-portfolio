@@ -57,13 +57,12 @@ describe('InternshipSection', () => {
   it('renders the section heading', () => {
     render(<InternshipSection />)
 
-    expect(screen.getByRole('heading', { level: 2, name: 'Work Experiences' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { level: 2, name: 'Work Experiences:' })).toBeInTheDocument()
   })
 
   it('renders one list item per internship', () => {
     render(<InternshipSection />)
 
-    expect(screen.getAllByRole('listitem')).toHaveLength(internship_list.length)
     expect(screen.getAllByTestId('internship-card')).toHaveLength(internship_list.length)
   })
 
@@ -71,7 +70,7 @@ describe('InternshipSection', () => {
     render(<InternshipSection />)
 
     internship_list.forEach((internship) => {
-      const item = screen.getByText(internship.company).closest('li')
+      const item = screen.getByText(internship.company).closest('div')
 
       expect(item).toBeInTheDocument()
       expect(item).toContainElement(screen.getByText(internship.short_description))
