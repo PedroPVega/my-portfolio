@@ -1,0 +1,22 @@
+#body {
+  font-family: 'Montserrat', sans-serif;
+  min-width: 720px;
+}
+
+#content-container {
+  display: block;
+  padding-right: 10%;
+  padding-left: 10%;
+}
+
+#content {
+  display: flex;
+}
+
+.grayText {
+  color: #545454;
+}
+
+.boldText {
+  font-weight: bold;
+}
