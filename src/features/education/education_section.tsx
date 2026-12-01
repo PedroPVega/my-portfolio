@@ -1,11 +1,14 @@
 // src/features/education/education_section.tsx
 import EducationCard from './education_card'
 import { education } from '../../data/education'
+import './education.css'
 
 function EducationSection() {
   return (
-    <div>
-      <h2>Studies (Masters degree):</h2>
+    <div id="education-section">
+      <h2 className="homepageSectionHeader">
+        Studies (<span className="grayText">Masters degree</span>):
+      </h2>
       {education.map((syllabus) => (
         <div key={syllabus.name}>
           <EducationCard
@@ -17,6 +20,7 @@ function EducationSection() {
           ></EducationCard>
         </div>
       ))}
+      <hr className="homepageSectionLines"></hr>
     </div>
   )
 }

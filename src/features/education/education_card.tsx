@@ -9,7 +9,7 @@ interface CardProps {
 
 function EducationCard({ name, faculty, degree, dates, city }: CardProps) {
   return (
-    <div>
+    <div className="educationCard">
       <h3>{dates + ': ' + name}</h3>
       <p>{faculty + ', ' + degree + ', ' + city}</p>
     </div>

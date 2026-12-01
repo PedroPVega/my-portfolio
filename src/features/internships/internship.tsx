@@ -7,10 +7,10 @@ interface CardProps {
 
 function InternshipCard({ title, description, dates }: CardProps) {
   return (
-    <div>
+    <div className="internshipCard">
       <section>
-        <h3>{'Company : ' + title}</h3>
-        <h4>{dates}</h4>
+        <h3>{title}</h3>
+        <span className="boldText">{dates}</span>
       </section>
       <p>{description}</p>
     </div>

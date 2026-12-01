@@ -2,6 +2,7 @@
 import InternshipCard from './internship'
 import ClickableCard from '../../components/clickable_card'
 import { internship_list } from '../../data/internships'
+import './internships.css'
 
 function InternshipSection() {
   const handleSelectInternship = () => {
@@ -9,8 +10,8 @@ function InternshipSection() {
   }
 
   return (
-    <div>
-      <h2>Work Experiences</h2>
+    <div id="internship-section">
+      <h2 className="homepageSectionHeader">Work Experiences:</h2>
       {internship_list.map((internship) => (
         <div key={internship.company}>
           <ClickableCard onSelect={handleSelectInternship}>
@@ -20,6 +21,7 @@ function InternshipSection() {
               dates={internship.dates}
             ></InternshipCard>
           </ClickableCard>
+          <hr className="homepageSectionLines"></hr>
         </div>
       ))}
     </div>

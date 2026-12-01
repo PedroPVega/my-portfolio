@@ -18,6 +18,6 @@ describe('InternshipCard', () => {
 
     render(<InternshipCard {...props} />)
 
-    expect(screen.getByRole('heading', { name: 'Company : Portfolio' })).toBeInTheDocument()
+    expect(screen.getByRole('heading', { name: 'Portfolio' })).toBeInTheDocument()
   })
 })
