@@ -1,0 +1,29 @@
+#center {
+  display: block;
+  width: 100%;
+  padding-left: 3%;
+  padding-right: 3%;
+  padding-top: 5px;
+}
+
+#center h2,
+#center h3,
+#center h4,
+#center h5,
+#center p {
+  margin: 0;
+}
+
+.homepageSectionHeader {
+  padding-bottom: 1%;
+  text-decoration-line: underline;
+  font-style: italic;
+}
+
+.homepageSectionLines {
+  background-color: #ebebeb;
+  height: 1px;
+  width: 94%;
+  border: none;
+  margin: 0;
+}
