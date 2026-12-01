@@ -2,6 +2,7 @@
 import Sidebar from '../../components/sidebar'
 import { competencies } from '../../data/competencies'
 import { hero } from '../../data/hero'
+import './competencies.css'
 
 function CompetenciesColumn() {
   const languages: string = competencies.prog_languages.join(', ')
@@ -13,24 +14,30 @@ function CompetenciesColumn() {
 
   return (
     <Sidebar>
-      <div>Nationality: {hero.nationality}</div>
-      <br />
       <div>
-        Tech stack:
-        <p>Fluent in: {languages}</p>
-        <p>Python Frameworks: {frameworks}</p>
-        <p>Databases: {dbs}</p>
-        <p>Monitoring tools: {monitoring_tools}</p>
-        <p>Deployment tools: {deployment_tools}</p>
-        <p>Other know-how's: {other}</p>
+        <span className="competenceCategoryFont">Nationality:</span> {hero.nationality}
       </div>
       <br />
       <div>
-        Soft skills:
-        <p>{competencies.fluency}</p>
-        <p>{competencies.management}</p>
-        <p>{competencies.engagements}</p>
-        <p>{competencies.qualities}</p>
+        <span className="competenceCategoryFont">Tech stack:</span>
+        <div className="indentedSection">
+          <p>Fluent in: {languages}</p>
+          <p>Python Frameworks: {frameworks}</p>
+          <p>Databases: {dbs}</p>
+          <p>Monitoring tools: {monitoring_tools}</p>
+          <p>Deployment tools: {deployment_tools}</p>
+          <p>Other know-how's: {other}</p>
+        </div>
+      </div>
+      <br />
+      <div>
+        <span className="competenceCategoryFont">Soft skills:</span>
+        <div className="indentedSection">
+          <p>{competencies.fluency}</p>
+          <p>{competencies.management}</p>
+          <p>{competencies.engagements}</p>
+          <p>{competencies.qualities}</p>
+        </div>
       </div>
     </Sidebar>
   )
