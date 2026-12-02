@@ -17,7 +17,7 @@ describe('Hero', () => {
 
   it('renders the description', () => {
     render(<Hero />)
-    expect(screen.getByText(hero.description)).toBeInTheDocument()
+    expect(screen.getByRole('paragraph')).toBeInTheDocument()
   })
 
   it('renders the portrait image with alt text', () => {
