@@ -16,7 +16,7 @@ export const education: readonly Education[] = [
     ],
     dates: '(2025 - 2026)',
     city: 'Freiburg, Germany',
-    degree: 'Master 2',
+    degree: '**Master 2**',
   },
   {
     name: 'Ecole Nationale Superieure de Cognitique',
@@ -34,6 +34,6 @@ export const education: readonly Education[] = [
     ],
     dates: '(2023 - 2026)',
     city: 'Bordeaux, France',
-    degree: 'BAC+5',
+    degree: '**BAC+5**',
   },
 ]
