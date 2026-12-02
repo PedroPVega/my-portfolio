@@ -1,6 +1,7 @@
 // src/features/hero/hero.tsx
 import { hero } from '../../data/hero'
 import portrait from '../../assets/Image.jpeg'
+import { RichText } from '../../components/rich_text'
 import './hero.css'
 
 function Hero() {
@@ -19,7 +20,9 @@ function Hero() {
         <div id="hero-line-container">
           <hr id="hero-line"></hr>
         </div>
-        <p>{hero.description}</p>
+        <p>
+          <RichText text={hero.description}></RichText>
+        </p>
       </section>
     </div>
   )

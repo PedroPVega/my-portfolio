@@ -1,4 +1,6 @@
 // src/features/internships/internship.tsx
+import { RichText } from '../../components/rich_text'
+
 interface CardProps {
   title: string
   description: string
@@ -12,7 +14,9 @@ function InternshipCard({ title, description, dates }: CardProps) {
         <h3>{title}</h3>
         <span className="boldText">{dates}</span>
       </section>
-      <p>{description}</p>
+      <p>
+        <RichText text={description}></RichText>
+      </p>
     </div>
   )
 }
