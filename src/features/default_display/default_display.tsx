@@ -2,12 +2,16 @@ import EducationSection from '../education/education_section'
 import InternshipSection from '../internships/internship_section'
 import './default_display.css'
 
-function DefaultDisplay() {
+interface default_display_props {
+  setDisplay: React.Dispatch<React.SetStateAction<string>>
+}
+
+function DefaultDisplay({ setDisplay }: default_display_props) {
   return (
-    <section id="center">
+    <>
       <EducationSection></EducationSection>
-      <InternshipSection></InternshipSection>
-    </section>
+      <InternshipSection setDisplay={setDisplay}></InternshipSection>
+    </>
   )
 }
 

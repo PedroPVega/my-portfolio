@@ -4,9 +4,15 @@ import ClickableCard from '../../components/clickable_card'
 import { internship_list } from '../../data/internships'
 import './internships.css'
 
-function InternshipSection() {
-  const handleSelectInternship = () => {
-    console.log('Card clicked')
+interface internship_section_props {
+  setDisplay: React.Dispatch<React.SetStateAction<string>>
+}
+
+function InternshipSection({ setDisplay }: internship_section_props) {
+  const handleSelectInternship = (cardClicked: string) => {
+    console.log('Card clicked : ' + cardClicked)
+    setDisplay(cardClicked)
+    console.log('--------------------')
   }
 
   return (
@@ -14,7 +20,11 @@ function InternshipSection() {
       <h2 className="homepageSectionHeader">Work Experiences:</h2>
       {internship_list.map((internship) => (
         <div key={internship.company}>
-          <ClickableCard onSelect={handleSelectInternship}>
+          <ClickableCard
+            onSelect={() => {
+              handleSelectInternship(internship.company)
+            }}
+          >
             <InternshipCard
               title={internship.company}
               description={internship.short_description}
