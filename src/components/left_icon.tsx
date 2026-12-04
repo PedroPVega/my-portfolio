@@ -1,0 +1,14 @@
+export function LeftIcon() {
+  return (
+    <svg
+      fill="currentColor"
+      aria-hidden="true"
+      viewBox="0 0 17 17"
+      xmlns="http://www.w3.org/2000/svg"
+      width="20px"
+      height="16px"
+    >
+      <path d="M5.207 8.471l7.146 7.147-0.707 0.707-7.853-7.854 7.854-7.853 0.707 0.707-7.147 7.146z" />
+    </svg>
+  )
+}
