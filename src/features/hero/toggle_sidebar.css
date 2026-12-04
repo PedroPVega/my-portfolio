@@ -1,0 +1,12 @@
+#toggle-sidebar {
+  display: flex;
+  align-items: center;
+  color: #545454;
+  min-width: 106px;
+  max-width: 110px;
+  min-height: 35px;
+}
+
+#text {
+  margin: 1%;
+}
