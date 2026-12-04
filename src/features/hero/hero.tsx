@@ -2,9 +2,15 @@
 import { hero } from '../../data/hero'
 import portrait from '../../assets/Image.jpeg'
 import { RichText } from '../../components/rich_text'
+import ToggleSbButton from './toggle_sidebar'
 import './hero.css'
 
-function Hero() {
+interface toggle_sb_setter {
+  toggleSidebar: React.Dispatch<React.SetStateAction<boolean>>
+  sidebar_active: boolean
+}
+
+function Hero({ toggleSidebar, sidebar_active }: toggle_sb_setter) {
   return (
     <div id="hero">
       <section id="hero-title">
@@ -20,9 +26,13 @@ function Hero() {
         <div id="hero-line-container">
           <hr id="hero-line"></hr>
         </div>
-        <p>
+        <p id="description-text">
           <RichText text={hero.description}></RichText>
         </p>
+        <ToggleSbButton
+          toggleSidebar={toggleSidebar}
+          sidebar_active={sidebar_active}
+        ></ToggleSbButton>
       </section>
     </div>
   )
