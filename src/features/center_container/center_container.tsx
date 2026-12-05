@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import DefaultDisplay from '../default_display/default_display'
+import InternshipLong from '../internships/internship_long'
 import './center_container.css'
 
 function CenterContainer() {
@@ -8,11 +9,9 @@ function CenterContainer() {
   return (
     <section id="center">
       {active_display === 'default' && <DefaultDisplay setDisplay={setDisplay} />}
-      {active_display === 'Atos' && <>Atos was clicked</>}
-      {active_display === 'ENSC (Ecole Nationale Supérieure de Cognitique)' && (
-        <>ENSC was clicked</>
+      {active_display != 'default' && (
+        <InternshipLong setDisplay={setDisplay} company={active_display} />
       )}
-      {active_display === 'LIG (Laboratoire Informatique de Grenoble)' && <>LIG was clicked</>}
     </section>
   )
 }
