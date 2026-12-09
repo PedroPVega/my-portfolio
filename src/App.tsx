@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import Hero from './features/hero/hero'
-import DefaultDisplay from './features/default_display/default_display'
+import CenterContainer from './features/center_container/center_container'
 import CompetenciesColumn from './features/competencies/competencies'
 import Footer from './features/contact/footer'
 import styles from './App.module.css'
@@ -18,7 +18,7 @@ function App() {
         <div id="content-container">
           <section id="content">
             {sidebar_active && <CompetenciesColumn />}
-            <DefaultDisplay />
+            <CenterContainer />
           </section>
         </div>
       </main>
