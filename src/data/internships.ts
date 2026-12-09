@@ -1,6 +1,5 @@
 import type { Internship } from '../types/internship'
 
-// import { skill_list } from './skills';
 export const internship_list: readonly Internship[] = [
   {
     company: 'Atos, France',
@@ -12,7 +11,20 @@ export const internship_list: readonly Internship[] = [
     dates: '2026 (April - September)',
     city: 'Pessac site',
     url: '',
-    skills: [],
+    skills: [
+      'Python',
+      'Docker',
+      'Kubernetes',
+      'Pytest',
+      'FastAPI',
+      'Langgraph',
+      'Milvus',
+      'PostgreSQL',
+      'GitActions',
+      'Argo workflows',
+      'MLFlow',
+      'Grafana',
+    ],
   },
   {
     company: 'ENSC (Ecole Nationale Supérieure de Cognitique)',
@@ -24,7 +36,7 @@ export const internship_list: readonly Internship[] = [
     dates: '2025 (June - August)',
     city: 'Talence',
     url: '',
-    skills: [],
+    skills: ['Python', 'Scikit', 'User-centered design', 'DaVinci Resolve'],
   },
   {
     company: 'LIG (Laboratoire Informatique de Grenoble)',
@@ -36,6 +48,6 @@ export const internship_list: readonly Internship[] = [
     dates: '2023 (June - July)',
     city: 'Grenoble',
     url: '',
-    skills: [],
+    skills: ['Arduino', 'LaTeX'],
   },
 ]

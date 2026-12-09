@@ -1,5 +1,3 @@
-import type { Skill } from './skill'
-
 export interface Internship {
   readonly company: string
   readonly team: string
@@ -8,5 +6,5 @@ export interface Internship {
   readonly dates: string
   readonly city: string
   readonly url?: string
-  readonly skills: Skill[]
+  readonly skills: string[]
 }
