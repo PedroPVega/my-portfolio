@@ -5,14 +5,16 @@ import './default_display.css'
 
 interface default_display_props {
   setDisplay: React.Dispatch<React.SetStateAction<string>>
+  setCompany: React.Dispatch<React.SetStateAction<string>>
+  setProject: React.Dispatch<React.SetStateAction<string>>
 }
 
-function DefaultDisplay({ setDisplay }: default_display_props) {
+function DefaultDisplay({ setDisplay, setCompany, setProject }: default_display_props) {
   return (
     <>
       <EducationSection />
-      <InternshipSection setDisplay={setDisplay} />
-      <ProjectSection />
+      <InternshipSection setDisplay={setDisplay} setCompany={setCompany} />
+      <ProjectSection setDisplay={setDisplay} setProject={setProject} />
     </>
   )
 }

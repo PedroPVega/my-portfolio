@@ -50,6 +50,7 @@ vi.mock('../../components/clickable_card', () => ({
 }))
 
 const mockSetDisplay = vi.fn()
+const mockSetCompany = vi.fn()
 
 describe('InternshipSection', () => {
   afterEach(() => {
@@ -57,19 +58,19 @@ describe('InternshipSection', () => {
   })
 
   it('renders the section heading', () => {
-    render(<InternshipSection setDisplay={mockSetDisplay} />)
+    render(<InternshipSection setDisplay={mockSetDisplay} setCompany={mockSetCompany} />)
 
     expect(screen.getByRole('heading', { level: 2, name: 'Work Experiences:' })).toBeInTheDocument()
   })
 
   it('renders one list item per internship', () => {
-    render(<InternshipSection setDisplay={mockSetDisplay} />)
+    render(<InternshipSection setDisplay={mockSetDisplay} setCompany={mockSetCompany} />)
 
     expect(screen.getAllByTestId('internship-card')).toHaveLength(internship_list.length)
   })
 
   it('passes company, description and dates to each InternshipCard', () => {
-    render(<InternshipSection setDisplay={mockSetDisplay} />)
+    render(<InternshipSection setDisplay={mockSetDisplay} setCompany={mockSetCompany} />)
 
     internship_list.forEach((internship) => {
       const item = screen.getByText(internship.company).closest('div')
@@ -81,7 +82,7 @@ describe('InternshipSection', () => {
   })
 
   it('wraps each InternshipCard in a ClickableCard', () => {
-    render(<InternshipSection setDisplay={mockSetDisplay} />)
+    render(<InternshipSection setDisplay={mockSetDisplay} setCompany={mockSetCompany} />)
 
     const clickableCards = screen.getAllByTestId('clickable-card')
     expect(clickableCards).toHaveLength(internship_list.length)

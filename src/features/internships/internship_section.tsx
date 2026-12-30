@@ -6,12 +6,14 @@ import './internships.css'
 
 interface internship_section_props {
   setDisplay: React.Dispatch<React.SetStateAction<string>>
+  setCompany: React.Dispatch<React.SetStateAction<string>>
 }
 
-function InternshipSection({ setDisplay }: internship_section_props) {
+function InternshipSection({ setDisplay, setCompany }: internship_section_props) {
   const handleSelectInternship = (cardClicked: string) => {
     console.log('Card clicked : ' + cardClicked)
-    setDisplay(cardClicked)
+    setDisplay('internship')
+    setCompany(cardClicked)
     console.log('--------------------')
   }
 

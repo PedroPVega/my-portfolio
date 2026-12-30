@@ -5,13 +5,18 @@ import './center_container.css'
 
 function CenterContainer() {
   const [active_display, setDisplay] = useState('default')
+  const [company_displayed, setCompany] = useState('null')
+  const [project_displayed, setProject] = useState('null')
 
   return (
     <section id="center">
-      {active_display === 'default' && <DefaultDisplay setDisplay={setDisplay} />}
-      {active_display != 'default' && (
-        <InternshipLong setDisplay={setDisplay} company={active_display} />
+      {active_display === 'default' && (
+        <DefaultDisplay setDisplay={setDisplay} setCompany={setCompany} setProject={setProject} />
       )}
+      {active_display === 'internship' && (
+        <InternshipLong setDisplay={setDisplay} company={company_displayed} />
+      )}
+      {active_display === 'project' && <p>project clicked: {project_displayed}</p>}
     </section>
   )
 }
