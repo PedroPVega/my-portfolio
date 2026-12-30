@@ -1,5 +1,6 @@
 import EducationSection from '../education/education_section'
 import InternshipSection from '../internships/internship_section'
+import ProjectSection from '../projects/project_section'
 import './default_display.css'
 
 interface default_display_props {
@@ -9,8 +10,9 @@ interface default_display_props {
 function DefaultDisplay({ setDisplay }: default_display_props) {
   return (
     <>
-      <EducationSection></EducationSection>
-      <InternshipSection setDisplay={setDisplay}></InternshipSection>
+      <EducationSection />
+      <InternshipSection setDisplay={setDisplay} />
+      <ProjectSection />
     </>
   )
 }
