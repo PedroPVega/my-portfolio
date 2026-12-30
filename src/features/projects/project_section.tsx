@@ -7,19 +7,22 @@ import './projects.css'
 interface project_section_props {
   setDisplay: React.Dispatch<React.SetStateAction<string>>
   setProject: React.Dispatch<React.SetStateAction<string>>
+  item_limit: number
 }
 
-function ProjectSection({ setDisplay, setProject }: project_section_props) {
+function ProjectSection({ setDisplay, setProject, item_limit }: project_section_props) {
   const handleSelectProject = (cardClicked: string) => {
     console.log('Card clicked : ' + cardClicked)
     setDisplay('project')
     setProject(cardClicked)
     console.log('--------------------')
   }
+  const visible_list = project_list.slice(0, Math.min(item_limit, project_list.length))
+
   return (
     <div id="project-section">
       <h2 className="homepageSectionHeader">Other projects:</h2>
-      {project_list.map((project) => (
+      {visible_list.map((project) => (
         <ClickableCard
           onSelect={() => {
             handleSelectProject(project.name)
