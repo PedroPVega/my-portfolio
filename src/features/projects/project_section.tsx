@@ -1,6 +1,7 @@
 // src/features/projects/projects_section.tsx
 import ProjectCard from './project_card'
 import { project_list } from '../../data/projects'
+import SeeMoreButton from '../../components/see_more_button'
 import ClickableCard from '../../components/clickable_card'
 import './projects.css'
 import '../shared/shared.css'
@@ -31,22 +32,14 @@ function ProjectSection({
       <div className="SectionHeaderContainer">
         <h2 className="homepageSectionHeader">Other projects:</h2>
         {active_display === 'default' && (
-          <button
-            onClick={() => {
-              setDisplay('all_projects')
-            }}
-          >
-            see more
-          </button>
+          <SeeMoreButton
+            setDisplay={setDisplay}
+            next_display="all_projects"
+            button_text="see more"
+          />
         )}
         {active_display === 'all_projects' && (
-          <button
-            onClick={() => {
-              setDisplay('default')
-            }}
-          >
-            see less
-          </button>
+          <SeeMoreButton setDisplay={setDisplay} next_display="default" button_text="see less" />
         )}
       </div>
       {visible_list.map((project) => (

@@ -1,5 +1,6 @@
 // src/features/internships/internship_section.tsx
 import InternshipCard from './internship'
+import SeeMoreButton from '../../components/see_more_button'
 import ClickableCard from '../../components/clickable_card'
 import { internship_list } from '../../data/internships'
 import './internships.css'
@@ -31,22 +32,14 @@ function InternshipSection({
       <div className="SectionHeaderContainer">
         <h2 className="homepageSectionHeader">Work Experiences:</h2>
         {active_display === 'default' && (
-          <button
-            onClick={() => {
-              setDisplay('all_internships')
-            }}
-          >
-            see more
-          </button>
+          <SeeMoreButton
+            setDisplay={setDisplay}
+            next_display="all_internships"
+            button_text="see more"
+          />
         )}
         {active_display === 'all_internships' && (
-          <button
-            onClick={() => {
-              setDisplay('default')
-            }}
-          >
-            see less
-          </button>
+          <SeeMoreButton setDisplay={setDisplay} next_display="default" button_text="see less" />
         )}
       </div>
       {visible_list.map((internship) => (
