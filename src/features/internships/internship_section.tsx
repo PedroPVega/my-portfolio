@@ -3,14 +3,21 @@ import InternshipCard from './internship'
 import ClickableCard from '../../components/clickable_card'
 import { internship_list } from '../../data/internships'
 import './internships.css'
+import '../shared/shared.css'
 
 interface internship_section_props {
   setDisplay: React.Dispatch<React.SetStateAction<string>>
   setCompany: React.Dispatch<React.SetStateAction<string>>
+  active_display: string
   item_limit: number
 }
 
-function InternshipSection({ setDisplay, setCompany, item_limit }: internship_section_props) {
+function InternshipSection({
+  setDisplay,
+  setCompany,
+  active_display,
+  item_limit,
+}: internship_section_props) {
   const handleSelectInternship = (cardClicked: string) => {
     console.log('Card clicked : ' + cardClicked)
     setDisplay('internship')
@@ -21,7 +28,27 @@ function InternshipSection({ setDisplay, setCompany, item_limit }: internship_se
 
   return (
     <div id="internship-section">
-      <h2 className="homepageSectionHeader">Work Experiences:</h2>
+      <div className="SectionHeaderContainer">
+        <h2 className="homepageSectionHeader">Work Experiences:</h2>
+        {active_display === 'default' && (
+          <button
+            onClick={() => {
+              setDisplay('all_internships')
+            }}
+          >
+            see more
+          </button>
+        )}
+        {active_display === 'all_internships' && (
+          <button
+            onClick={() => {
+              setDisplay('default')
+            }}
+          >
+            see less
+          </button>
+        )}
+      </div>
       {visible_list.map((internship) => (
         <div key={internship.company}>
           <ClickableCard

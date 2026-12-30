@@ -1,0 +1,4 @@
+.SectionHeaderContainer {
+  display: flex;
+  justify-content: space-between;
+}
