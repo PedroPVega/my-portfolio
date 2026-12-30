@@ -1,4 +1,4 @@
-type kind = 'portfolio' | 'personal project' | 'uni project'
+type kind = 'Portfolio' | 'Personal project' | 'Uni project'
 
 export interface Project {
   readonly kind: kind
@@ -8,5 +8,5 @@ export interface Project {
   readonly name: string
   readonly short_description: string
   readonly long_description: string
-  readonly members: number
+  readonly members: string
 }
