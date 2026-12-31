@@ -33,6 +33,11 @@ export const skill_list: readonly Skill[] = [
     kind: 'infrastructure',
     brand_color: '#326CE5',
   },
+  {
+    name: 'Netlify',
+    kind: 'infrastructure',
+    brand_color: '#000000',
+  },
   // Python frameworks
   {
     name: 'Pytest',
@@ -99,9 +104,19 @@ export const skill_list: readonly Skill[] = [
     brand_color: '#61DAFB',
   },
   {
+    name: 'ESLint',
+    kind: 'other',
+    brand_color: '#4B32C3',
+  },
+  {
     name: 'MatLab',
     kind: 'signal-processing',
     brand_color: '#F46800',
+  },
+  {
+    name: 'Unity',
+    kind: 'other',
+    brand_color: '#000000',
   },
   {
     name: 'Arduino',
